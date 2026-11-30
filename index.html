@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>David Urrego · Data Folio</title>
+<meta name="description" content="Portafolio de ciencia de datos, analítica e inteligencia artificial de David Alexander Urrego Higuita.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/folio.css">
+</head>
+<body>
+
+<header class="strip">
+  <div class="wrap strip-in">
+    <a class="brand" href="#inicio">David Urrego</a>
+    <nav aria-label="Secciones">
+      <a href="#habilidades">Habilidades</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#trayectoria">Trayectoria</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="band hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <div class="who">
+          <img src="img/foto.png" alt="Fotografía de David Alexander Urrego Higuita" width="96" height="96">
+          <div><b>David Alexander Urrego Higuita</b><span>Científico de datos · Analítica e IA aplicada · Medellín</span></div>
+        </div>
+        <h1>Ciencia de datos e IA aplicada a problemas reales</h1>
+        <p class="lead">Especialista en Ciencia de Datos y Analítica, magíster en Gestión de CTeI y bioingeniero. Construyo modelos predictivos, pipelines de datos, tableros y agentes con LLM para el sector público, la industria y los gremios en Colombia.</p>
+        <div class="cta">
+          <a class="btn" href="#proyectos">Ver proyectos</a>
+          <a class="btn ghost" href="https://github.com/davidurr">GitHub</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/davidalexanderurregohiguita/">LinkedIn</a>
+          <a class="btn ghost" href="cv/HV_DavidUrrego_DataScience_2026.pdf" download>Descargar CV</a>
+        </div>
+      </div>
+      <dl class="kpis" id="kpis"></dl>
+    </div>
+  </section>
+
+  <section class="band" id="habilidades" aria-labelledby="h-hab">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-hab">Habilidades respaldadas por proyectos</h2>
+        <p>Cada habilidad cuenta los proyectos del portafolio donde se aplicó. Pase el cursor o toque una barra para ver los proyectos; haga clic para filtrar el portafolio.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="panel">
+          <h3>Proyectos por habilidad</h3>
+          <div id="skillBars" class="bars" role="list"></div>
+        </div>
+        <div class="panel">
+          <h3>Perfil por área</h3>
+          <div class="fig" id="radar" role="img" aria-label="Gráfico de radar con la cobertura de cada área de habilidad"></div>
+          <ul class="area-list" id="areaList"></ul>
+        </div>
+      </div>
+      <div class="panel matrix-panel">
+        <h3>Matriz proyecto × habilidad</h3>
+        <p class="note"><span class="sw sw2"></span> habilidad central del proyecto <span class="sw sw1"></span> habilidad de apoyo</p>
+        <div class="scroll"><table class="matrix" id="matrix"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="proyectos" aria-labelledby="h-proy">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-proy">Proyectos</h2>
+        <p>Algunos clientes se presentan de forma anónima por protección de datos; se describe el tipo de organización, el problema y la solución.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrar por área"></div>
+      <p class="active-skill" id="activeSkill" hidden></p>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section class="band" id="trayectoria" aria-labelledby="h-tray">
+    <div class="wrap two">
+      <div>
+        <h2 id="h-tray">Trayectoria</h2>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+      <div>
+        <h2>Formación</h2>
+        <ul class="plain" id="education"></ul>
+        <h3 class="mt">Certificaciones</h3>
+        <ul class="plain small" id="certs"></ul>
+        <h3 class="mt">Publicaciones seleccionadas</h3>
+        <ul class="plain small" id="pubs"></ul>
+        <p class="note">19 publicaciones en ResearchGate con 26 coautores. Google Scholar: 26 citas, índice h 3. <a href="https://scholar.google.com/citations?user=QIm4FzwAAAAJ&amp;hl=es">Google Scholar</a> · <a href="https://www.researchgate.net/profile/David-Alexander-Urrego-Higuita">ResearchGate</a> · <a href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001352700">CvLAC</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band contact" id="contacto" aria-labelledby="h-cont">
+    <div class="wrap contact-in">
+      <div>
+        <h2 id="h-cont">Hablemos de datos</h2>
+        <p>Abierto a roles de Data Scientist, Analytics Engineer, BI y desarrollo de soluciones con IA generativa.</p>
+      </div>
+      <ul class="plain contact-list">
+        <li>Correo: <a href="mailto:davidurrego19@gmail.com">davidurrego19@gmail.com</a></li>
+        <li>GitHub: <a href="https://github.com/davidurr">github.com/davidurr</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/davidalexanderurregohiguita/">davidalexanderurregohiguita</a></li>
+        <li>CvLAC: <a href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001352700">perfil en Minciencias</a></li>
+        <li>Hoja de vida: <a href="cv/HV_DavidUrrego_DataScience_2026.pdf" download>descargar PDF</a></li>
+        <li>Medellín, Colombia · Español nativo · Inglés C1</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">David Alexander Urrego Higuita · Data Folio 2026</footer>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="js/data.js"></script>
+<script src="js/folio.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resumen de habilidades · David Urrego</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/folio.css">
+<style>
+  body{width:1280px}
+  .poster-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:24px}
+  .poster-head p{margin:6px 0 0;color:var(--ink2)}
+  .poster-kpis{display:flex;gap:28px;text-align:right}
+  .poster-kpis b{display:block;font:700 34px "Space Grotesk",sans-serif;color:var(--accent)}
+  .poster-kpis span{font-size:13px;color:var(--ink2)}
+  .src{font-size:13px;color:var(--ink2);margin-top:12px}
+</style>
+</head>
+<body>
+<div class="strip"><div class="wrap strip-in"><span class="brand">David Alexander Urrego Higuita</span><span>Ciencia de datos · Analítica · IA</span></div></div>
+<section class="band" id="habilidades">
+  <div class="wrap">
+    <div class="poster-head">
+      <div><h2>Habilidades respaldadas por proyectos</h2>
+      <p>Número de proyectos del portafolio en los que se aplicó cada habilidad.</p></div>
+      <div class="poster-kpis" id="pk"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="panel"><h3>Proyectos por habilidad</h3><div id="skillBars" class="bars"></div></div>
+      <div class="panel"><h3>Perfil por área</h3><div class="fig" id="radar"></div><ul class="area-list" id="areaList"></ul></div>
+    </div>
+    <div class="panel matrix-panel">
+      <h3>Matriz proyecto × habilidad</h3>
+      <p class="note"><span class="sw sw2"></span> central <span class="sw sw1"></span> de apoyo</p>
+      <div class="scroll"><table class="matrix" id="matrix"></table></div>
+    </div>
+    <p class="src">Clientes anonimizados por protección de datos. Detalle en el Data Folio.</p>
+  </div>
+</section>
+<div hidden><dl id="kpis"></dl><div id="filters"></div><p id="activeSkill"></p><div id="cards"></div><section id="proyectos"></section><ol id="timeline"></ol><ul id="education"></ul><ul id="certs"></ul><ul id="pubs"></ul></div>
+<div class="tip" id="tip" hidden></div>
+<script src="js/data.js"></script>
+<script src="js/folio.js"></script>
+<script>
+  document.getElementById("pk").innerHTML =
+    `<div><b>${PROJECTS.length}</b><span>proyectos</span></div><div><b>${SKILLS.length}</b><span>habilidades</span></div><div><b>${AREAS.length}</b><span>áreas</span></div>`;
+</script>
+</body>
+</html>
