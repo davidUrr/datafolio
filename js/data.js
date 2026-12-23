@@ -18,6 +18,7 @@ window.SKILLS = [
   {id:"ens",   area:"ml",  name:"Ensambles (RF, GBR, LightGBM)"},
   {id:"hpo",   area:"ml",  name:"Optimización (Optuna, CV)"},
   {id:"imb",   area:"ml",  name:"Clases desbalanceadas (SMOTE)"},
+  {id:"anom",  area:"ml",  name:"Detección de anomalías (Isolation Forest)"},
   {id:"dl",    area:"ml",  name:"Deep learning y visión (CNN)"},
   {id:"nlp",   area:"nlp", name:"NLP clásico (TF‑IDF, NER)"},
   {id:"topic", area:"nlp", name:"Modelado de tópicos (LDA)"},
@@ -49,6 +50,16 @@ window.SKILLS = [
 ];
 
 window.PROJECTS = [
+  {id:"fraude", short:"Detección de fraude con tarjeta", areas:["ml","bi"],
+   title:"Detección de fraude: reglas de negocio vs. anomalías vs. XGBoost",
+   ctx:"Proyecto propio · Kaggle Playground Series S6E11 (datos sintéticos de transacciones)",
+   problem:"Un área de fraude no necesita solo un buen AUC: necesita saber cuánto fraude captura con las alertas que alcanza a revisar.",
+   solution:"Comparé un motor de 11 reglas con puntaje, un Isolation Forest sin etiqueta y XGBoost con validación cruzada estratificada de 5 pliegues, sobre 33 variables (9 derivadas con criterio de negocio). Evalué con ROC‑AUC, PR‑AUC y una tabla de presupuesto de alertas. Incluye un pipeline equivalente en PySpark y el notebook para Kaggle.",
+   result:"699.960 transacciones con 1,67 % de fraude. XGBoost: PR‑AUC 0,51 frente a 0,29 de las reglas; revisando el 1 % de las transacciones captura 38,6 % del fraude, con 644 aciertos por cada 1.000 alertas.",
+   stack:"Python, pandas, scikit-learn, XGBoost, matplotlib, PySpark",
+   skills:{sup:2,ens:2,imb:2,anom:2,eda:2,kpi:2},
+   links:[{label:"Repositorio",url:"https://github.com/davidUrr/fraude-tarjetas"}]},
+
   {id:"bodega", short:"Bodega de datos financiera", areas:["de"],
    title:"Bodega de datos financiera de empresas colombianas",
    ctx:"Proyecto propio con datos públicos y comerciales",
